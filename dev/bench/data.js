@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1777563856544,
-  "repoUrl": "https://github.com/yamadashy/repomix",
+  "lastUpdate": 1796306959321,
+  "repoUrl": "https://github.com/nicolette-duclare/repomix",
   "entries": {
     "Repomix Performance": [
       {
@@ -4230,6 +4230,44 @@ window.BENCHMARK_DATA = {
             "range": "±28",
             "unit": "ms",
             "extra": "Median of 19 runs\nQ1: 1729ms, Q3: 1757ms\nAll times: 1706, 1723, 1727, 1727, 1729, 1730, 1731, 1733, 1739, 1743, 1747, 1749, 1750, 1752, 1757, 1759, 1763, 1764, 1765ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a4dbfd8119952283e016805b055735a051c67e09",
+          "message": "Merge pull request #2078 from yamadashy/renovate/root-non-major-dependencies\n\nfix(deps): update root non-major dependencies",
+          "timestamp": "2026-12-03T00:28:16+09:00",
+          "tree_id": "c781aa847a72252772a5035793fc1d4288704312",
+          "url": "https://github.com/nicolette-duclare/repomix/commit/a4dbfd8119952283e016805b055735a051c67e09"
+        },
+        "date": 1796306958908,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Repomix Pack (Linux)",
+            "value": 881,
+            "range": "±15",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 873ms, Q3: 888ms\nAll times: 854, 862, 863, 864, 866, 873, 873, 874, 876, 878, 881, 884, 884, 884, 886, 888, 901, 910, 930, 992ms"
+          },
+          {
+            "name": "Repomix Pack (Windows)",
+            "value": 1236,
+            "range": "±29",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1225ms, Q3: 1254ms\nAll times: 1201, 1202, 1214, 1218, 1223, 1225, 1226, 1228, 1229, 1230, 1236, 1237, 1241, 1241, 1242, 1254, 1256, 1262, 1263, 1310ms"
           }
         ]
       }
